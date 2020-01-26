@@ -1,0 +1,15 @@
+# AUTOMATIC WINDING MACHINE:
+
+ |Objective|Constraints|functions|
+ |Semi Automatic|Size-5 cubic unit|Notifying after a coil|
+ |Portable|Budget-Rs 2000|Detect the turns of material while winding|
+ |Saftey|Number of winds/min-30|     __   |
+ | User-friendly |   __        |    __     |
+
+ # PROBLEM DEFINITION:
+              
+
+Design an automatic winding machine which is portable, user-friendly and ensures safety. It should be designed within a budget of Rs 2000 rupees, The size should be 5 cubic feet. The number of windings should be a maximum of 30. The machine must notify after completion of a coil with Buzzer and a LED light and also detect the number of turns of the material winding.
+
+     
+  
