@@ -14,6 +14,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |8|How many coils windings required at a time?|One|Constraint|
 |9|Should the machine notify after winding?|Yes|Function|
 |10|Should it detect the number of turns?|Yes|Function|
+|11|Should it sense the material?|Yes|Function|
 
 ## **Basic survey and requirements:**
 |Observation from surveys|Requirements|
