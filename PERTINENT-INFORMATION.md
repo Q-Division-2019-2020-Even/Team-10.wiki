@@ -4,7 +4,7 @@ A winding machine is a machine for wrapping string, twine, cord, thread, yarn, r
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/s-l1000.jpg)
 
-
+[https://youtu.be/pLotAKkUkww](www.youtube.com)
 
 ## In textiles
 Winders are used heavily in textile manufacturing, especially in preparation for weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners. 
