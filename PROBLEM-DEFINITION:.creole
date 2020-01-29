@@ -4,13 +4,13 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 ##  **Questions and answers:**
 
 |Sl.no|Questions|Answers|Objective/Functions/Constraints|
-|1|Should the machine be automatic or manual?|Semisutomatic|Objective|
+|1|Should the machine be automatic or manual?|Semiautomatic|Objective|
 |2|The machine should be fixed or portable?|Portable|Objective|
 |3|What should be the maximum weight?|Less than 2Kg|Constraint|
 |4|What should be the size of a machine?|5 Cubic feet|Constraint|
 |5|How many winds should be wounded/minute|30 winds/minute|Constraint|
 |6|Should the machine be user-friendly?|Yes|Objective|
-|7|How much machine can cost?| Within Rs 300|Constraint|
+|7|How much machine can cost?| Within Rs 3000|Constraint|
 |8|How many coils windings required at a time?|One|Constraint|
 |9|Should the machine notify after winding?|Yes|Function|
 |10|Should it detect the number of turns?|Yes|Function|
