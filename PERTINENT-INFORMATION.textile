@@ -26,6 +26,20 @@ Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on 
  2. Cantilevered turret winding machine
  3. Carriage style winding machine
 
+### Methods of winding coil:
+The coordination of rotational and translational motions is necessitating when
+transferring wire to bobbin. There are many methods to winds a coil nowadays. Previous
+study shows there are two of the most common methods of winding coils are spindle
+winding and fly winding. In the spindle winding process, the coil is wound by rotating its
+core or bobbin. In the fly winding process, the bobbin is fixed and the wire is wrapped
+around it . Spindle winding are easiest compare to fly winding process because it can
+control the wire position uniformly and smooth compare to fly winding. Fly winding are
+tend to get twisted because of inconsistent twisting and inaccurate wire displacement. The
+centripetal force in spindle winding machine wire tension is required to rotate the wire in
+circular path. It leads to a looser coil and reduces the coil tightening forces. If there is
+less reduction, spindle winding are desirable because of the ability to control the wire
+position.
+
 ## +Available features+
 ### +Automatic splice initiation+
 The benefits of automatic splicing add up to significantly increased productivity, greater quality control and reduced waste. It consists of a tail grabber and automatic diameter calculated splice initiation technique. The precision shear wheel and anvil mechanism guarantees a clean cut and no overlap. The splicing technique is divided into two major categories based on the type of joint, they are, Butt splicing where adhesives are used and Lap splicing:lap joint by means of applying heat and pressing it. 
@@ -41,6 +55,7 @@ It consists of a knife blade which is used to cut the web when the maximum roll 
 ### +Manual or automatic roll change+
 The rolls have to be changed when the maximum roll diameter is reached this can be achieved either manually or automatically. The unit consists of a regulating circuit, which detects the web speed and speed of the carriage. The regulator sets the web speed and speed of the carriage by comparing the web tension with an adjustable web tension set point. Modern automated winders are capable of reasonable high speed roll set change and core introduction, Tissue winders making toilet roll can change over at running speed, Paper and board winders need to stop the winding process to cut the sheet and glue the paper on to a new wind up core, Top line winders introduce the paper core through a maintenance pit down stairs, with web interruption time as low as 15 seconds, More traditional, winders actual web stopped set turn out change time can be as low as 45 seconds, these modern change efficiency upgrades, make it possible for mills to maintain production over one winder for each paper machine and still carry out maintenance without risk to product quality. 
 
+
  ### +__**@Information collected by various sources@**__+:
 
 |Sl. No|Component or parts used|Mechanism or Working principle Identified|Image|
@@ -49,7 +64,6 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |3|Battery|Power supply|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/battery%2001.jpg!|
 |5|Bearing|Free movement of shaft|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/bearing.jpg!|
 |6|Arduino|Open source electronic used for hardware and software|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/aurdino.jpg!|
-
 
 ***
 +__**@References@**__+
