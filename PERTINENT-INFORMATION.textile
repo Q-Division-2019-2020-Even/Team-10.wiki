@@ -55,6 +55,8 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 ## References 
 
 |Sl.No|References|
-|1|ww1.ardino.cc|
+|1|forum.ardino.cc|
 |2|www.youtube.com|
 |3|Wikipedia|
+|4|Quora|
+|5|
