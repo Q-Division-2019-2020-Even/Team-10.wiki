@@ -56,7 +56,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 
 
 1] "Info-1":https://www.researchgate.net/publication/224392093_Tension_Control_of_a_Winding_Machine_for_Rectangular_Coils
-2] "Tension Control of a Winding Machine" :https://www.researchgate.net/publication/329738381_Automatic_Coil_Winding_Machine/citation/download
+2] "Tension Control of a Winding Machine":https://www.researchgate.net/publication/329738381_Automatic_Coil_Winding_Machine/citation/download
 3] "DESIGN AND DEVELOPMENT OF AUTOMATIC COIL WINDING MACHINE":https://www.irjet.net/archives/V5/i6/IRJET-V5I6258.pdf
 4] "A Review Paper on Silk Winding Machine from IRJET":https://www.irjet.net/archives/V4/i3/IRJET-V4I3158.pdf
 
