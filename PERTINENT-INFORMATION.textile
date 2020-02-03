@@ -48,7 +48,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |2|Switch|On-Off mechanism|-|
 |3|Battery|Power supply|-|
 |5|Bearing|Free movement of shaft|-|
-|6|Arduino|Open source electronic used for hardware and software|-|
+|6|Arduino|Open source electronic used for hardware and software|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/aurdino.jpg!|
 
 
 ***
