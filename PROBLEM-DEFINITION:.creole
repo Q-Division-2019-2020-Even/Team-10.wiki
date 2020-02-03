@@ -4,7 +4,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 ##  **Questions and answers:**
 
 |Sl.no|Questions|Answers|Objective/Functions/Constraints|
-|1|Should the machine be automatic or manual?|Semiautomatic|Objective|
+|1|Should the machine be automatic or manual?|Automatic|Objective|
 |2|The machine should be fixed or portable?|Portable|Objective|
 |3|What should be the maximum weight?|Less than 2Kg|Constraint|
 |4|What should be the size of a machine?|5 Cubic feet|Constraint|
