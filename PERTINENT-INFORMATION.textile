@@ -59,8 +59,9 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 2] "Info-2":https://www.researchgate.net/publication/329738381_Automatic_Coil_Winding_Machine/citation/download
 3] "Info-3":https://www.irjet.net/archives/V5/i6/IRJET-V5I6258.pdf
 4] A Review Paper on Silk Winding Machine from IRJET -"Info-4":https://www.irjet.net/archives/V4/i3/IRJET-V4I3158.pdf
+
 5] Bindu B, Hemasuganya K, Srilekha V, " Design of
-Automated Coil Winding Machine" International Journal
-for Research in Applied Science & Engineering
-Technology (IJRASET) Volume 4 Issue V, May 2016, page
-no. 230-236
+    Automated Coil Winding Machine" International Journal
+        for Research in Applied Science & Engineering
+            Technology (IJRASET) Volume 4 Issue V, May 2016, page
+               no. 230-236
