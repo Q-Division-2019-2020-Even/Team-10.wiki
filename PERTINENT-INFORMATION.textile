@@ -45,7 +45,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 
 |Sl. No|Component or parts used|Mechanism or Working principle Identified|Image|
 |1|DC Components|Rotation and movement for winding|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/dc%20motor.jpg!|
-|2|Switch|On-Off mechanism|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/switch.jpg!|
+|2|Switch|On-Off mechanism|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/power-switches-500x500.jpg!|
 |3|Battery|Power supply|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/battery%2001.jpg!|
 |5|Bearing|Free movement of shaft|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/bearing.jpg!|
 |6|Arduino|Open source electronic used for hardware and software|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/aurdino.jpg!|
