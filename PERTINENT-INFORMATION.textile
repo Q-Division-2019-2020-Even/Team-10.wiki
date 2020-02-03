@@ -43,7 +43,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 
 ##Information collected by various sources:
 
-|Sl.no|Component or parts used|Mechanism or Working principle Identified|Links|
+|Sl. No|Component or parts used|Mechanism or Working principle Identified|Links|
 |1|DC Components|Rotation and movement for winding|-|
 |2|Switch|On-Off mechanism|-|
 |3|Battery|Power supply|-|
@@ -51,6 +51,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |6|Arduino|Open source electronic used for hardware and software|-|
 
 ##References 
-|Sl. No|Rferences|
-|1||
-|2|
+|Sl. No|References|
+|1|http://ww1.ardino.cc|
+|2|www.youtube.com|
+|3|Wikipedia|
