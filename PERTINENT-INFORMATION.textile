@@ -50,8 +50,9 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 |5|Bearing|Free movement of shaft|-|
 |6|Arduino|Open source electronic used for hardware and software|-|
 
-##References 
-|Sl. No|References|
-|1|http://ww1.ardino.cc|
+## References 
+
+|Sl.No|References|
+|1|ww1.ardino.cc|
 |2|www.youtube.com|
 |3|Wikipedia|
