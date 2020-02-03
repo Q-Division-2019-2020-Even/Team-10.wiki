@@ -55,7 +55,7 @@ The rolls have to be changed when the maximum roll diameter is reached this can 
 ## References 
 
 |Sl.No|References|
-"Winding Machine Info":https://www.researchgate.net/publication/224392093_Tension_Control_of_a_Winding_Machine_for_Rectangular_Coils/
+"Winding Machine Info":https://www.researchgate.net/publication/224392093_Tension_Control_of_a_Winding_Machine_for_Rectangular_Coils
 |1|forum.ardino.cc|
 |2|www.youtube.com|
 |3|Wikipedia|
