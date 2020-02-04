@@ -20,15 +20,15 @@ __+Types of winding machine+__
 
 
  *Winding machines are classified based on the materials they are winding, some major types are:*
-
-*1. Coil winding machine
- 2. Film winding machine
- 3. Rope winding machine
- 4. Paper winding machine
- 5. Foil winding machine
- 6. Roll slitting machines
- 7. spool winding machine
- 8. cop winding machine*
+|SL.NO|TYPE|IMAGE|
+|1|  Coil winding machine|  !https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Coil%20winding%20machine.jfif!|
+|2|  Film winding machine|           !https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Film%20winding%20machine.jfif!|
+|3| Rope winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Rope%20winding%20machine.jfif!|
+|4| Paper winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Paper%20winding%20machine.jfif!|
+|5| Foil winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Foil%20winding%20machine.jfif!|
+|6| Roll slitting machines|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Roll%20slitting%20machines.jpg!|
+|7| spool winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/spool%20winding%20machine.jpg!|
+|8| cop winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cop%20winding%20machine.jpg!|
 
 *On the basis of working the winders are classified as follows:*
  1. Shaft or shaft-less winding machine
