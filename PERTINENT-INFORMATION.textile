@@ -27,13 +27,8 @@ __+Types of winding machine+__
 |4| Paper winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Paper%20winding%20machine.jfif!|
 |5| Foil winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Foil%20winding%20machine.jfif!|
 |6| Roll slitting machines|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Roll%20slitting%20machines.jpg!|
-|7| spool winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/spool%20winding%20machine.jpg!|
-|8| cop winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cop%20winding%20machine.jpg!|
-
-*On the basis of working the winders are classified as follows:*
- 1. Shaft or shaft-less winding machine
- 2. Cantilevered turret winding machine
- 3. Carriage style winding machine*
+|7| Spool winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/spool%20winding%20machine.jpg!|
+|8| Cop winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cop%20winding%20machine.jpg!|
 
 
  *Methods of winding coil:*
@@ -51,6 +46,13 @@ centripetal force in spindle winding machine wire tension is required to rotate 
 circular path. It leads to a looser coil and reduces the coil tightening forces. If there is
 less reduction, spindle winding are desirable because of the ability to control the wire
 position.*
+
+
+*On the basis of working the winders are classified as follows:*
+ 1. Shaft or shaft-less winding machine
+ 2. Cantilevered turret winding machine
+ 3. Carriage style winding machine*
+
 
  +Available features+
 
