@@ -76,8 +76,7 @@ An optical sensor is placed above or under the web to be controlled. Standard se
  ### +__**@Information collected by various sources@**__+:
 
 |Sl. No|Component or parts used|Mechanism or Working principle Identified|Image|
-|1|DC Components|Rotation and movement for winding|
-!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/dc%20motor.jpg!|
+|1|DC Components|Rotation and movement for winding|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/dc%20motor.jpg!|
 |2|Switch|On-Off mechanism|
 !https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/power-switches-500x500.jpg!|
 |3|Battery|Power supply|
