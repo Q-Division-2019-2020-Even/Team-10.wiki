@@ -1,1 +1,0 @@
-## DESIGN IDEA 01:
