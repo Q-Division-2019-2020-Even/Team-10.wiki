@@ -10,7 +10,7 @@
 /Assign weightage for the stated objectives/
 
 |Objectives|Weightage|
-|Safety|8|
+|Safety|5|
 |Ease of use|7|
 |Portability|4|
 |Use of standard parts|6|
@@ -19,7 +19,7 @@
 
 *PUGH chart:*
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|Safety|8|||||
+|Safety|5|||||
 |Ease of use|7|||||
 |Portability|4|||||
 |Use of standard parts|6|||||
