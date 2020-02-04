@@ -1,0 +1,14 @@
+Below are the identified and prioritized objectives
+1. Safety
+2. Ease of use
+3. Portability
+4. Use of standard parts
+5. Cost
+
+Assign weightage for the stated objectives
+|Objectives|Weightage|
+|Safety|8|
+|Ease of use|7|
+|Portability|4|
+|Use of standard parts|6|
+|Cost|3|
