@@ -19,13 +19,13 @@
 
 *PUGH chart:*
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|Safety|5|||||
-|Ease of use|7|||||
-|Portability|4|||||
-|Use of standard parts|6|||||
-|Cost|3|||||
-|+ Score| |||||
-|- Score| |||||
-|Total| |||||
+|Safety|5|0|Datum|0|0|
+|Ease of use|7|- -|Datum|-|++|
+|Portability|4|+|Datum|+|+|
+|Use of standard parts|6|+|Datum|++|-|
+|Cost|3|-|Datum|-|+|
+|+ Score| |10|0|16|21|
+|- Score| |-17|0|-10|-6|
+|Total| |-7|0|6|15|
 
 The best concept selected is Design Idea 4
