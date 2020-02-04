@@ -8,7 +8,6 @@
 
 ## DESIGN IDEA 03:
 
-
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/DESIGN%20IDEA%2003.jpeg)
 
 ## DESIGN IDEA 04: 
