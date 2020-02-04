@@ -1,8 +1,11 @@
-**Need Statement:**
+#+BEGIN_QUOTE
+*Need Statement:*
+#+END_QUOTE
+
 Wire winding coils are used in motors, solenoids, inductors, and many other electrical equipments. Today, coil windings are no more preferred by laborers. Industrial machine is much efficient and fast in doing this job. An industry which manufactures such machines is interested in making ready a small scale demo machine. 
 
-##  **Questions and answers:**
 
+*Questions and answers:*
 |Sl.no|Questions|Answers|Objective/Functions/Constraints|
 |1|Should the machine be automatic or manual?|Automatic|Objective|
 |2|The machine should be fixed or portable?|Portable|Objective|
@@ -16,7 +19,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |10|Should it detect the number of turns?|Yes|Function|
 |11|Should it sense the material?|Yes|Function|
 
-## **Basic survey and requirements:**
+*Basic survey and requirements:*
 |Observation from surveys|Requirements|
 |1. Weight of Machine|It should be easy to carry and transportable|
 |2. No. of operations|The machine should work fine for at least 8-10 attempts|
@@ -24,17 +27,21 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |4. No. of turns to be coiled|The machine should wind minimum of 30 coils per minute|
 |5. Materials to be used|Material used to build must be non-toxic and light weight|
 
-## **Identifying Clients Objectives:**
+
+*Identifying Clients Objectives:*
 |Sl. No|Objectives|
 |1.|Machine should be automatic.|
 |2.|Machine should be portable.|
 |3.|Machine should be user-friendly.|
 |4.|Machine should ensure safety to the user.|
 
-### //**Problem definition version 1.1:**//
- //****Design an automatic winding machine which is portable, user-friendly and ensures user's safety.****//
+#+BEGIN_QUOTE
+/Problem definition version 1.1:/
+#+END_QUOTE
+
+/Design an automatic winding machine which is portable, user-friendly and ensures user's safety./
  
-## **Identify constraints:**
+*Identify constraints:*
 |Sl. No|Constraints|
 |1.|Machine should be light-weighted.|
 |2.|Dimensions: 5 cubic ft.|
@@ -43,10 +50,16 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |5.|It must be made of non-toxic material.|
 |6.|Cost of the machine should be within Rs-3000.|
 
-###//**Problem definition version 1.2:**
-////Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must be light weighted, not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously. ////
+#+BEGIN_QUOTE
+/Problem definition version 1.2:/
+#+END_QUOTE
 
-## **Establish Functions:**
+/Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must be light weighted, not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously./
+
+
+
+
+*Establish Functions:*
 |Sl. No|Functions|
 |1.|Sense the material.|
 |2.|Wind the material.|
@@ -54,8 +67,11 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |4.|Cut the wire after the limit.|
 |5.|Dispensing of the finished product.|
 
-###//**Problem definition version 1.3**//:
-//Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously. The machine should sense the material, wind the material, indicate the completion of the process, cut the wire after the limit and properly dispense the product.//
+#+BEGIN_QUOTE
+/Problem definition version 1.3/
+
+#+END_QUOTE
+/Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously. The machine should sense the material, wind the material, indicate the completion of the process, cut the wire after the limit and properly dispense the product./
 
 
 
