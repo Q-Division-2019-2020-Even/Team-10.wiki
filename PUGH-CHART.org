@@ -5,6 +5,7 @@ Below are the identified and prioritized objectives
 4. Use of standard parts
 5. Cost
 
+
 Assign weightage for the stated objectives
 |Objectives|Weightage|
 |Safety|8|
@@ -12,3 +13,17 @@ Assign weightage for the stated objectives
 |Portability|4|
 |Use of standard parts|6|
 |Cost|3|
+
+
+PUGH chart:
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Safety|8|||||
+|Ease of use|7|||||
+|Portability|4|||||
+|Use of standard parts|6|||||
+|Cost|3|||||
+|+ Score| |||||
+|- Score| |||||
+|Total| |||||
+
+The best concept selected is Design Idea 4
