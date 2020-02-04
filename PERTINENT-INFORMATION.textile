@@ -78,5 +78,5 @@ An optical sensor is placed above or under the web to be controlled. Standard se
 3] "A Review Paper on Silk Winding Machine from IRJET":https://www.irjet.net/archives/V4/i3/IRJET-V4I3158.pdf
 4] Bindu B, Hemasuganya K, Srilekha V, "+Design of Automated Coil Winding Machine+"
   International Journal  for Research in Applied Science & Engineering Technology (IJRASET) 
-   Volume 4 Issue V, May 2016, page no. @230-236@
+   Volume 4 Issue V, May 2016, page no. 230-236
                
