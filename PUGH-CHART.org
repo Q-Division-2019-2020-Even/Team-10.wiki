@@ -1,5 +1,5 @@
 #+BEGIN_QUOTE
-/Below are the identified and prioritized objectives/
+/Below are the identified and prioritized objectives:/
 #+END_QUOTE
 
 
@@ -11,7 +11,7 @@
 
 
 #+BEGIN_QUOTE
-/Assign weightage for the stated objectives/
+/Assign weightage for the stated objectives:/
 
 #+END_QUOTE
 
@@ -23,7 +23,7 @@
 |Cost|3|
 
 #+BEGIN_QUOTE
-*PUGH chart:*
+*PUGH CHART:*
 #+END_QUOTE
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
