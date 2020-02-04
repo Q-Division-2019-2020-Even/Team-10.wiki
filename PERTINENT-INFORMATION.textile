@@ -60,9 +60,9 @@ position.*
 
  +Web break detection+
 
-*Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors: 
+*Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:* 
 
-1.Fiber optic IR measurement sensors
+*1.Fiber optic IR measurement sensors
 2.Contact optic sensors
 3.Non-contact optic sensors
 4.Diameter roll Build rate calculation break detector or drum wrap detection
