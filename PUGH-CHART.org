@@ -28,6 +28,8 @@
 |- Score| |-17|0|-10|-6|
 |Total| |-7|0|6|15|
 
-The best concept selected is Design Idea 4
+The best concept selected is /*Design Idea 4*/
 
 Justifications:
+
+[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(6).png]]
