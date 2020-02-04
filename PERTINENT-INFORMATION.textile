@@ -28,7 +28,7 @@ __+Types of winding machine+__
 |5| Foil winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Foil%20winding%20machine.jfif!|
 |6| Roll slitting machines|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Roll%20slitting%20machines%20222.jfif!|
 |7| Spool winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/spool%20winding%20machine%20222.jfif!|
-|8| Cop winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cop%20winding%20machine%20222.jpg!|
+|8| Cop winding machine|!https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cop%20winding%20machine%20XXXXXXXXXXXXXXXXXXXXXXX.jpg!|
 
 
  *Methods of winding coil:*
