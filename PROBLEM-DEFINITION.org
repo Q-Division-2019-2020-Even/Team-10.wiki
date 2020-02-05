@@ -43,12 +43,10 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
  
 *Identify constraints:*
 |Sl. No|Constraints|
-|1.|Machine should be light-weighted.|
-|2.|Dimensions: 5 cubic ft.|
-|3.|Machine should wind a minimum of 30 turns in a minute.|
-|4.|The machine should work for 3-4 hrs continuously.|
-|5.|It must be made of non-toxic material.|
-|6.|Cost of the machine should be within Rs-3000.|
+|1.|Dimensions: 5 cubic ft.|
+|2.|Machine should wind a minimum of 30 turns in a minute.|
+|3.|The machine should work for 3-4 hrs continuously.|
+|4.|Cost of the machine should be within Rs-3000.|
 
 #+BEGIN_QUOTE
 /Problem definition version 1.2:/
