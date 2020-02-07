@@ -27,16 +27,16 @@
 #+END_QUOTE
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|Safety|5|0|Datum|0|0|
-|Ease of use|7|-- --|Datum|--|++|
-|Portability|4|+|Datum|+|+|
-|Use of standard parts|6|+|Datum|++|--|
-|Cost|3|--|Datum|--|+|
-|+ Score| |10|0|16|21|
-|-- Score| |-17|0|-10|-6|
-|Total| |-7|0|6|15|
+|Safety|5|Datum|--|--|--|
+|Ease of use|7|Datum|+|++|+|
+|Portability|4|Datum|--|--|--|
+|Use of standard parts|6|Datum|+|+|+|
+|Cost|3|Datum|--|-- --|-- --|
+|+ Score| |0|13|20|13|
+|-- Score| |0|--12|--15|--15|
+|Total| |0|1|5|--2|
 
-The best concept selected is *Design Idea 4*
+The best concept selected is *Design Idea 3*
 
 #+BEGIN_QUOTE
 /Justifications:/
