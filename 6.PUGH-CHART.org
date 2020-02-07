@@ -37,7 +37,7 @@
 |Total| |0|0|4|--3|
 
 The best concept selected is *Design Idea 3*
-[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%20%2003.jpeg]]
+[[design  03.jpeg]]
 #+BEGIN_QUOTE
 /Justifications:/
 #+END_QUOTE
