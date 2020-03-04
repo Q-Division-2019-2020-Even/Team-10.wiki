@@ -12,6 +12,4 @@
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(16).png)
 
 ## FINAL MODEL:         WINDING MACHINE:
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(10).png)
-
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(11).png)
+![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(13).png)
