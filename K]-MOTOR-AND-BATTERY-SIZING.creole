@@ -1,0 +1,27 @@
+**MOTOR SIZING** 
+
+
+Number of motors used in our Automatic Winding Machine are listed below:-
+
+----
+
+
+|Sl No.|No. of motors used|Position of Motor|Kind of motor needed|
+|1.|1|Output bobin|DC Motor|
+|2.|1|Cutting unit|Servo motor|
+|3.|1|Linear motion unit|Servo motor|
+Selected motors with their RPM, Voltage and power consumption:-
+
+----
+
+
+|sl No.|Selected motor type|RPM|Current consumption|Voltage required|Power consumption|
+|1.|DC motor|15|300mA|12V||
+|2.|Servo motor|60||12V||
+|3.|Servo motor|||||
+Justification:-
+
+----
+
+
+Load torque = Total mass * Radius of shaft
