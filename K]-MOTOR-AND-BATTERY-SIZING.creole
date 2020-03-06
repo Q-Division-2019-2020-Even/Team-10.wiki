@@ -63,10 +63,10 @@ Force (F) = m * g = 0.1 * 980 = **5.88 N**
 
 **Torque** = F * r * f = 5.88 * 15 * 1.5 = **132.3 kg-cm**
 
-|sl No.|Selected motor type|Torque(in kg-cm)|RPM|Current consumption|Voltage required|Power consumption|
-|1.|DC motor|6.615|15|300mA|12V||
-|2.|Servo motor-1|441|-|170mA|||
-|3.|Servo motor-2|132.3|-|120mA|||
+|sl No.|Selected motor type|Torque(in kg-cm)|RPM|Current consumption|Voltage required|
+|1.|DC motor|6.615|15|300mA|12V|
+|2.|Servo motor-1|441|-|170mA|5v|
+|3.|Servo motor-2|132.3|-|120mA|10-12V|
 //Justification:-//
 
 ----
