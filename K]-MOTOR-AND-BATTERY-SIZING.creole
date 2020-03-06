@@ -1,25 +1,73 @@
-**MOTOR SIZING** 
+**MOTOR SIZING AND BATTERY SIZING**
 
 
-Number of motors used in our Automatic Winding Machine are listed below:-
+
+
+//Number of motors used in our Automatic Winding Machine are listed below:-//
+
 
 ----
 
+Total number of motors used are 3:
+|Sl No.|Kind of motor needed|Position of Motor|
+|1.|DC Motor|Output bobin|
+|2.|Servo motor|Cutting unit|
+|3.|Servo motor|Linear motion unit|
+//Selected motors with their RPM, Voltage and power consumption:-//
 
-|Sl No.|No. of motors used|Position of Motor|Kind of motor needed|
-|1.|1|Output bobin|DC Motor|
-|2.|1|Cutting unit|Servo motor|
-|3.|1|Linear motion unit|Servo motor|
-Selected motors with their RPM, Voltage and power consumption:-
 
 ----
+**1] DC Motor:**
 
+Mass of shaft (m)= 100g = 0.1 kg
 
-|sl No.|Selected motor type|RPM|Current consumption|Voltage required|Power consumption|
-|1.|DC motor|15|300mA|12V||
-Justification:-
+Radius of the shaft (r)= 0.75cm
+
+Co-efficient of friction between nylon rod and acrylic sheet (μ) = 0.06
+
+Acceleration due to gravity (g) = 9.8 m/s² = 980 cm/s²
+
+Factor of safety (f) = 1.5
+
+Force (F) = m * g * μ = 0.1 * 980 * 0.06 = **5.88 N**
+
+**Torque** = F * r * f = 5.88 * 0.75 * 1.5 = **6.615 kg-cm**
+
+//**DC MOTOR - 15 RATED RPM AT 12 V**//
+
+**2] Servo motor - 1:** 
+
+Mass (m) = 20 g = 0.02 kg
+
+Perpendicular distance (r) = 15 cm
+
+Acceleration due to gravity (g) = 9.8 m/s² = 980 cm/s²
+
+Factor of safety (f) = 1.5
+
+Force (F) = m * g = 0.02 * 980 = **19.6 N**
+
+**Torque** = F * r * f = 19.6 * 15 * 1.5 = **441 kg-cm**
+
+**3] Servo motor - 2:** 
+
+Mass (m) = 100 g = 0.1 kg
+
+Perpendicular distance (r) = 15 cm
+
+Acceleration due to gravity (g) = 9.8 m/s² = 980 cm/s²
+
+Factor of safety (f) = 1.5
+
+Force (F) = m * g = 0.1 * 980 = **5.88 N**
+
+**Torque** = F * r * f = 5.88 * 15 * 1.5 = **132.3 kg-cm**
+
+|sl No.|Selected motor type|Torque(in kg-cm)|RPM|Current consumption|Voltage required|Power consumption|
+|1.|DC motor|6.615|15|300mA|12V||
+|2.|Servo motor-1|441|-|200mA|||
+|3.|Servo motor-2|132.3|-|200mA|||
+//Justification:-//
 
 ----
-
-
-Load torque = Total mass * Radius of shaft
+**Load torque = Total mass * Radius of shaft**
