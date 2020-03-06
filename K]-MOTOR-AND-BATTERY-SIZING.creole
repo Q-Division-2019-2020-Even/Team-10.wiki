@@ -17,8 +17,6 @@ Selected motors with their RPM, Voltage and power consumption:-
 
 |sl No.|Selected motor type|RPM|Current consumption|Voltage required|Power consumption|
 |1.|DC motor|15|300mA|12V||
-|2.|Servo motor|60||12V||
-|3.|Servo motor|||||
 Justification:-
 
 ----
