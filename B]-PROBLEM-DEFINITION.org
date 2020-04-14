@@ -16,8 +16,6 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |7|How much machine can cost?| Within Rs 3000|Constraint|
 |8|How many coils windings required at a time?|One|Constraint|
 |9|Should the machine notify after winding?|Yes|Function|
-|10|Should it detect the number of turns?|Yes|Function|
-|11|Should it sense the material?|Yes|Function|
 
 *Basic survey and requirements:*
 |Observation from surveys|Requirements|
@@ -60,17 +58,16 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 
 *Establish Functions:*
 |Sl. No|Functions|
-|1.|Sense the material.|
-|2.|Wind the material.|
-|3.|Indicate that the process has been completed.|
-|4.|Cut the wire after the limit.|
-|5.|Dispensing of the finished product.|
+|1.|Wind the material.|
+|2.|Indicate that the process has been completed.|
+|3.|Cut the wire after the limit.|
+|4.|Dispensing of the finished product.|
 
 #+BEGIN_QUOTE
 /Problem definition version 1.3/
 
 #+END_QUOTE
-/Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must weigh less than 2 Kg, not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously. The machine should sense the material, wind the material, indicate the completion of the process, cut the wire after the limit and properly dispense the product./
+/Design an automatic winding machine that is portable, user-friendly and ensures user's safety. The machine must weigh less than 2 Kg, not exceed the volume of 5 cubic feet, should be able to wind a minimum of 30 turns per minute, budget to build should not exceed Rs.3000 and it should work for 3-4 hrs continuously. The machine should wind the material, indicate the completion of the process, cut the wire after the limit and properly dispense the product./
 
 
 
