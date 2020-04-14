@@ -42,9 +42,4 @@ The best concept selected is *Design Idea 3*
 
 
 
-#+BEGIN_QUOTE
-/Justifications:/
-#+END_QUOTE
 
-
-[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(10).png]]
