@@ -1,0 +1,22 @@
+**Sub systems identified:**
+
+1. Spool handling unit
+
+2. Linear motion unit
+
+3. Cutting unit
+
+|Spool handling unit|Linear motion unit|Cutting unit|
+|Material interaction|||
+|Data interaction|||
+|Spatial interaction|||
+
+|Linear motion unit|Spool handling unit|Cutting unit|
+|Material interaction|||
+|Data interaction|||
+|Spatial interaction|||
+
+|Cutting unit|Linear motion unit|Spool handling unit|
+|Material interaction|||
+|Data interaction|||
+|Spatial interaction|||
