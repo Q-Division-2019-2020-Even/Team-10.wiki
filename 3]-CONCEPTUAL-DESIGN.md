@@ -28,6 +28,51 @@
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2004.jpeg)
 
 
+/Below are the identified and prioritized objectives:/
+
+
+
+1. Safety
+2. Ease of use
+3. Portability
+4. Use of standard parts
+5. Cost
+
+
+
+/Assign weightage for the stated objectives:/
+
+
+
+|Objectives|Weightage|
+|Safety|6|
+|Ease of use|7|
+|Portability|4|
+|Use of standard parts|6|
+|Cost|3|
+
+
+*PUGH CHART:*
+
+
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Safety|6|Datum|0|--|--|
+|Ease of use|7|Datum|+|++|+|
+|Portability|4|Datum|--|--|--|
+|Use of standard parts|6|Datum|0|+|+|
+|Cost|3|Datum|--|-- --|-- --|
+|+ Score| |0|7|20|13|
+|-- Score| |0|--7|--16|--16|
+|Total| |0|0|4|--3|
+
+The best concept selected is *Design Idea 3*
+
+[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/final%20sketch%20000.jpg]]
+
+
+
+
+
 References:
 1. https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.weareknitters.com%2Fknitting-tips%2Forganize-yarn-knitting-intarsia-jacquard%2F&psig=AOvVaw13Uk7FeSK-GBqOPa7PdGBt&ust=1580914717717000&source=images&cd=vfe&ved=0CAMQjB1qFwoTCJjLzreUuOcCFQAAAAAdAAAAABAD
 2. http://t0.gstatic.com/images?q=tbn%3AANd9GcRZ3ELeDjXlqpIoJqKNX_rBzNoYobnKkEFv5oaWvOqbFNsQN9hJkw8Gaeox8DONPKGRDg0kdtL0&usqp=CAc
