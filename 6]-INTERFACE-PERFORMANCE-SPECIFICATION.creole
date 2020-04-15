@@ -28,16 +28,16 @@
 
 
 |Linear motion unit|Spool handling unit|Cutting unit|
-|Material interaction|Material:Wool of 1.5-2 mm|--|
+|Material interaction|Material:Wool of 1.5-2 mm thickness|--|
 |Data interaction|--|--|
 |Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for to and fro motion|--|
 
 |Spool handling unit|Linear motion unit|Cutting unit|
-|Material interaction|Material:Wool of 1.5-2 mm|Material:Wool of 1.5-2 mm|
+|Material interaction|Material:Wool of 1.5-2 mm thickness|Material:Wool of 1.5-2 mm thickness|
 |Data interaction|--|--|
 |Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for to and fro motion|Degrees of freedom=2 i.e. 1 for winding and another for rack and pinion motion|
 
 |Cutting unit|Spool handling unit|Linear motion unit|
-|Material interaction|Material:Wool of 1.5-2 mm|--|
+|Material interaction|Material:Wool of 1.5-2 mm thickness|--|
 |Data interaction|--|--|
 |Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for rack and pinion motion|--|
