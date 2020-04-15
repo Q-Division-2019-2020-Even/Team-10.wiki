@@ -1,15 +1,23 @@
-Winding unit:
+### Flow chart:
+
+_Winding unit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/winding.PNG)
 
-Linear motion unit:
+***
+
+_Linear motion unit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/linearmotion.PNG)
+
+***
 
 Cuttting unit:
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cuttingPNG.PNG)
 
-Final flow chart:
+***
+
+_Final flow chart:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/ffff.PNG)
