@@ -9,14 +9,31 @@
 |Linear motion unit|Spool handling unit|Cutting unit|
 |Material interaction|✔|--|
 |Data interaction|--|--|
-|Spatial interaction|✔||
+|Spatial interaction|✔|--|
 
 |Spool handling unit|Linear motion unit|Cutting unit|
-|Material interaction|||
-|Data interaction|||
-|Spatial interaction|||
+|Material interaction|✔|--|
+|Data interaction|--|--|
+|Spatial interaction|✔|--|
 
 |Cutting unit|Spool handling unit|Linear motion unit|
-|Material interaction|||
-|Data interaction|||
-|Spatial interaction|||
+|Material interaction|✔|--|
+|Data interaction|--|--|
+|Spatial interaction|✔|--|
+
+
+
+|Linear motion unit|Spool handling unit|Cutting unit|
+|Material interaction|Specification:|--|
+|Data interaction|--|--|
+|Spatial interaction|Specification:|--|
+
+|Spool handling unit|Linear motion unit|Cutting unit|
+|Material interaction|Specification:|--|
+|Data interaction|--|--|
+|Spatial interaction|Specification:|--|
+
+|Cutting unit|Spool handling unit|Linear motion unit|
+|Material interaction|Specification:|--|
+|Data interaction|--|--|
+|Spatial interaction|Specification:|--|
