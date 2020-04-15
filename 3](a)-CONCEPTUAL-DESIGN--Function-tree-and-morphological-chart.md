@@ -7,46 +7,6 @@
 [[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(18).png]]
 [[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(7).png]]
 
-/Below are the identified and prioritized objectives:/
-
-
-
-1. Safety
-2. Ease of use
-3. Portability
-4. Use of standard parts
-5. Cost
-
-
-
-/Assign weightage for the stated objectives:/
-
-
-
-|Objectives|Weightage|
-|Safety|6|
-|Ease of use|7|
-|Portability|4|
-|Use of standard parts|6|
-|Cost|3|
-
-
-*PUGH CHART:*
-
-
-|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|Safety|6|Datum|0|--|--|
-|Ease of use|7|Datum|+|++|+|
-|Portability|4|Datum|--|--|--|
-|Use of standard parts|6|Datum|0|+|+|
-|Cost|3|Datum|--|-- --|-- --|
-|+ Score| |0|7|20|13|
-|-- Score| |0|--7|--16|--16|
-|Total| |0|0|4|--3|
-
-The best concept selected is *Design Idea 3*
-
-[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/final%20sketch%20000.jpg]]
 
 
 
