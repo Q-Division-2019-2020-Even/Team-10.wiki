@@ -12,7 +12,7 @@
 
 ## DESIGN IDEA 04: 
 
-[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2004.jpeg]]
+![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2004.jpeg)
 
 
 /Below are the identified and prioritized objectives:/
