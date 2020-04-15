@@ -30,14 +30,14 @@
 |Linear motion unit|Spool handling unit|Cutting unit|
 |Material interaction|Material:Wool of 1.5-2 mm|--|
 |Data interaction|--|--|
-|Spatial interaction|Degrees of freedom=0|--|
+|Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for to and fro motion|--|
 
 |Spool handling unit|Linear motion unit|Cutting unit|
 |Material interaction|Material:Wool of 1.5-2 mm|--|
 |Data interaction|--|--|
-|Spatial interaction|Degrees of freedom=0|--|
+|Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for to and fro motion|--|
 
 |Cutting unit|Spool handling unit|Linear motion unit|
-|Material interaction|Specification:|--|
+|Material interaction|Material:Wool of 1.5-2 mm|--|
 |Data interaction|--|--|
-|Spatial interaction|Specification:|--|
+|Spatial interaction|Degrees of freedom=2 i.e. 1 for winding and another for rack and pinion motion|--|
