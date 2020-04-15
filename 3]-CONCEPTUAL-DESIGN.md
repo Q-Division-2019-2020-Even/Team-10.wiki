@@ -1,16 +1,3 @@
-### Function tree
-***
-
-
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(21).png)
-
-
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(18).png)
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Screenshot%20(7).png)
-
-***
-
-
 ## DESIGN IDEA 01:
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2001.jpeg)
@@ -21,11 +8,11 @@
 
 ## DESIGN IDEA 03:
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/final%20sketch%20000.jpg)
+[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/final%20sketch%20000.jpg]]
 
 ## DESIGN IDEA 04: 
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2004.jpeg)
+[[https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/design%2004.jpeg]]
 
 
 /Below are the identified and prioritized objectives:/
