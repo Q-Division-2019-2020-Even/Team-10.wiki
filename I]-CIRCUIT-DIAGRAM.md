@@ -1,1 +1,1 @@
-Circuit Diagram  ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/circuit%20of%20our%20model.PNG)
+Circuit Diagram  ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Capture.PNG)
