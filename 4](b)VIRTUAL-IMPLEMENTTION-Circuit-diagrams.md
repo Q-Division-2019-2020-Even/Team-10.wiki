@@ -1,17 +1,25 @@
-Circuit Diagram:
+### Circuit Diagram:
 
-Winding circuit:
+_Winding circuit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/wind.PNG)
 
-Linear motion circuit:
+***
+
+_Linear motion circuit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/linear.PNG)
 
-Cutting circuit:
+
+***
+
+_Cutting circuit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/wind.PNG)
 
-Final circuit:
+
+***
+
+_Final circuit:_
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Capture.PNG)
