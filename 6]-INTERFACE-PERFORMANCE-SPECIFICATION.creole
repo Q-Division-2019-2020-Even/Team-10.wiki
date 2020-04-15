@@ -8,8 +8,8 @@
 
 |Linear motion unit|Spool handling unit|Cutting unit|
 |Material interaction|✔|--|
-|Data interaction|||
-|Spatial interaction|||
+|Data interaction|--|--|
+|Spatial interaction|✔||
 
 |Spool handling unit|Linear motion unit|Cutting unit|
 |Material interaction|||
