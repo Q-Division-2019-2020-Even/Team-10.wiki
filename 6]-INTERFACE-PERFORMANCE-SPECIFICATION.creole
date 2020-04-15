@@ -23,6 +23,10 @@
 
 
 
+----
+
+
+
 |Linear motion unit|Spool handling unit|Cutting unit|
 |Material interaction|Specification:|--|
 |Data interaction|--|--|
