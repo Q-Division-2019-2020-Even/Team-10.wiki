@@ -5,5 +5,6 @@
 |Winding around the output spool|It should take place with linear motion|
 |Making the wool to wind uniformly| The serovo motor should move from 0 to 90 degree periodically in order too wind the wool uniformly throughout the bobbin|
 |Linear motion|The article used for linear motion should be perpendicular to the base|
+|Stop the winding |DC motor should be stopped after some time given.|
 |Indicate the end of the process|The LED blinks for a second after winding is completed| 
 |Cutting of the wool|The blade must be moved using rack and pinion for efficient cutting| 
