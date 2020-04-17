@@ -1,4 +1,4 @@
-|Functions|Specifications|
+|**Functions**|**Specifications**|
 |Hold the spool|Should be parallel to the base|
 |Indicate the start of the process|The LED blinks for a second| 
 |Drag the wool|The DC motor placed at the output should drag the wool smoothly with the help of pulleys|
