@@ -20,4 +20,4 @@ Cuttting unit:
 
 _Final flow chart:_
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/ffff.PNG)
+![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/fCapture.PNG)
