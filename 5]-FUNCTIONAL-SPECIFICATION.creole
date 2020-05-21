@@ -3,9 +3,9 @@
 |2|Indicate the start of the process|The LED blinks for 1 second| 
 |3|Wind the wool|The DC motor-1 placed at the output spool should drag the wool smoothly with the help of pulleys with at least 30 winds per minute|
 |4|Linear motion|The article used for linear motion should be perpendicular to the base with approximate height of 10 cm attached to the servo motor|
-|5|Uniform winding of the wool|The servo motor should move from 0° to 90° and then to 0° periodically in order to wind the wool uniformly throughout the spool|
-|6|Stop the winding |DC motor-1 and the servo motor should be stopped after the winding process is completed|
+|5|Uniform winding of the wool|The servo motor should move from 50° to 120° and then to 50° periodically in order to wind the wool uniformly throughout the spool|
+|6|Stop the winding |DC motor-1 and the servo motor should be stopped after the winding process is completed using delay|
 |7|Indicate the completion of winding|The LED blinks for 1 second after completion of winding| 
-|8|Move the blade to the position|DC motor-2 is started in order to move the blade with the help of rack and pinion mechanism to the position to cut the wool for 4 seconds|
+|8|Move the blade to the position|DC motor-2 is started in order to move the blade to the position to cut the wool for 4 seconds|
 |9|Cut the wool|DC motor-1 is made to run for 1 second so that the wool gets cut| 
 |10|Blade back to its position|The DC motor-2 is run in anticlockwise direction to bring back the blade to original position for 4 seconds|
