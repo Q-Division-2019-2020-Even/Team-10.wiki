@@ -14,7 +14,7 @@ _Linear motion unit:_
 
 Cuttting unit:
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/cuttingPNG.PNG)
+![](https://github.com/Q-Division-2019-2020-Even/Team-10/blob/master/Captur.PNG)
 
 ***
 
