@@ -30,14 +30,14 @@
 
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|Safety|6|Datum|0|--|--|
+|Safety|6|Datum|0|-|-|
 |Ease of use|7|Datum|+|++|+|
-|Portability|4|Datum|--|--|--|
+|Portability|4|Datum|-|-|-|
 |Use of standard parts|6|Datum|0|+|+|
-|Cost|3|Datum|--|-- --|-- --|
+|Cost|3|Datum|-|- -|- -|
 |+ Score| |0|7|20|13|
-|-- Score| |0|--7|--16|--16|
-|Total| |0|0|4|--3|
+|-- Score| |0|-7|-16|-16|
+|Total| |0|0|4|-3|
 
 The best concept selected is **Design Idea 3:**
 
